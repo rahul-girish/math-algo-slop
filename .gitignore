@@ -1,0 +1,9 @@
+build/
+results/
+data/synthetic_campus/
+*.o
+*.a
+*.out
+.DS_Store
+__pycache__/
+*.pyc
